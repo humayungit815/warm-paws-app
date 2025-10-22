@@ -93,9 +93,9 @@ const Login = () => {
 
 						{/* Divider Line */}
 						<div className="flex items-center my-6">
-							<hr className="flex-grow border-gray-600" />
+							<hr className="grow border-gray-600" />
 							<span className="text-gray-400 mx-2 text-sm">or</span>
-							<hr className="flex-grow border-gray-600" />
+							<hr className="grow border-gray-600" />
 						</div>
 						{/* Google Login Button */}
 						<button

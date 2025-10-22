@@ -14,6 +14,7 @@ import {auth} from "./../../Firebase/firebase.init";
 const AuthProvider = ({children}) => {
 	const [error, setError] = useState("");
 	const [user, setUser] = useState(null);
+	const [loading, setLoading] = useState(true);
 
 	const createUser = (email, password) => {
 		return createUserWithEmailAndPassword(auth, email, password);
@@ -40,6 +41,7 @@ const AuthProvider = ({children}) => {
 	useEffect(() => {
 		const unsubscribe = onAuthStateChanged(auth, currentUser => {
 			setUser(currentUser);
+			setLoading(false);
 		});
 		return () => {
 			unsubscribe();
@@ -56,6 +58,7 @@ const AuthProvider = ({children}) => {
 		signOutUser,
 		signInWithGoogle,
 		updateUser,
+		loading,
 	};
 
 	return <AuthContext value={authInfo}>{children}</AuthContext>;

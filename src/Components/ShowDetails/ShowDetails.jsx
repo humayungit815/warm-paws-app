@@ -1,6 +1,7 @@
 import React, {useEffect, useState} from "react";
 import {useLoaderData, useParams} from "react-router";
 import DetailsCard from "../DetailsCard/DetailsCard";
+import BookService from "../BookService/BookService";
 
 const ShowDetails = () => {
 	const data = useLoaderData();
@@ -14,8 +15,9 @@ const ShowDetails = () => {
 	}, [data, id]);
 
 	return (
-		<div>
+		<div className="flex justify-center items-center gap-30">
 			<DetailsCard services={services}></DetailsCard>
+			<BookService></BookService>
 		</div>
 	);
 };

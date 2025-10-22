@@ -40,7 +40,11 @@ const Navbar = () => {
 				<div className="flex items-center gap-3">
 					{user ? (
 						<div className="relative group">
-							<img className="w-[40px] h-[40px]" src={user?.photoURL} alt="" />
+							<img
+								className="w-[40px] h-[40px] rounded-full"
+								src={user?.photoURL}
+								alt=""
+							/>
 							<p className="absolute top-10 left-1/2 -translate-x-1/2 bg-gray-800 text-white text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity duration-200">
 								{user?.displayName || "Unknown User"}
 							</p>
