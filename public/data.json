@@ -1,0 +1,74 @@
+[
+	{
+		"serviceId": 1,
+		"serviceName": "Winter Coat Fitting for Dogs",
+		"providerName": "PawCare Studio",
+		"providerEmail": "info@pawcare.com",
+		"price": 25,
+		"rating": 4.9,
+		"slotsAvailable": 4,
+		"description": "Custom coat fitting and warm outfit options to keep your dog comfortable in the cold.",
+		"image": "https://i.ibb.co.com/5gwhB7h6/kitty-cat-kitten-pet-45201.jpg",
+		"category": "Clothing"
+	},
+	{
+		"serviceId": 2,
+		"serviceName": "Winter Grooming & Paw Treatment",
+		"providerName": "CozyPets Grooming",
+		"providerEmail": "hello@cozypets.com",
+		"price": 30,
+		"rating": 4.8,
+		"slotsAvailable": 3,
+		"description": "Professional grooming with moisturizing paw balm and winter-safe shampoo.",
+		"image": "https://i.ibb.co.com/5gwhB7h6/kitty-cat-kitten-pet-45201.jpg",
+		"category": "Grooming"
+	},
+	{
+		"serviceId": 3,
+		"serviceName": "Heated Kennel Stay",
+		"providerName": "WarmPaws Boarding",
+		"providerEmail": "contact@warmpaws.com",
+		"price": 45,
+		"rating": 4.7,
+		"slotsAvailable": 5,
+		"description": "Overnight pet boarding with heated sleeping areas, cozy bedding, and constant supervision.",
+		"image": "https://i.ibb.co.com/5gwhB7h6/kitty-cat-kitten-pet-45201.jpg",
+		"category": "Boarding"
+	},
+	{
+		"serviceId": 4,
+		"serviceName": "Pet Nutrition for Winter",
+		"providerName": "HealthyTail Nutrition",
+		"providerEmail": "support@healthytail.com",
+		"price": 20,
+		"rating": 4.6,
+		"slotsAvailable": 6,
+		"description": "Seasonal meal plans rich in essential fats and vitamins to strengthen your pet’s immunity during cold months.",
+		"image": "https://i.ibb.co.com/5gwhB7h6/kitty-cat-kitten-pet-45201.jpg",
+		"category": "Nutrition"
+	},
+	{
+		"serviceId": 5,
+		"serviceName": "Winter Walk Assistance",
+		"providerName": "SnowySteps Pet Care",
+		"providerEmail": "walks@snowysteps.com",
+		"price": 18,
+		"rating": 4.5,
+		"slotsAvailable": 8,
+		"description": "Safe outdoor walks with boot protection and reflective winter jackets for your pets.",
+		"image": "https://i.ibb.co.com/5gwhB7h6/kitty-cat-kitten-pet-45201.jpg",
+		"category": "Walking"
+	},
+	{
+		"serviceId": 6,
+		"serviceName": "Emergency Winter Vet Checkup",
+		"providerName": "FurHealth Clinic",
+		"providerEmail": "care@furhealth.com",
+		"price": 40,
+		"rating": 5.0,
+		"slotsAvailable": 2,
+		"description": "Quick winter wellness checkups for pets, ensuring they stay healthy and protected from cold-related issues.",
+		"image": "https://i.ibb.co.com/5gwhB7h6/kitty-cat-kitten-pet-45201.jpg",
+		"category": "Health"
+	}
+]
