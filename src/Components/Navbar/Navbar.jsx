@@ -15,7 +15,7 @@ const Navbar = () => {
 
 	return (
 		<div>
-			<nav className="flex flex-col md:flex-row gap-4 md:gap-0 justify-between items-center py-5 px-10 bg-white shadow-md">
+			<nav className="flex flex-col md:flex-row gap-4 md:gap-0 justify-between items-center py-5 px-10 bg-white">
 				<div className="flex gap-2">
 					<img className="w-[30px]" src={logoImg} alt="" />
 					<h1 className="text-2xl font-bold text-blue-700">WarmPaws</h1>

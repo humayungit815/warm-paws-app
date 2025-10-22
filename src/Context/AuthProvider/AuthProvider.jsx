@@ -38,6 +38,10 @@ const AuthProvider = ({children}) => {
 		return updateProfile(auth.currentUser, updateData);
 	};
 
+	const updateProfileData = profileData => {
+		return updateProfile(auth.currentUser, profileData);
+	};
+
 	useEffect(() => {
 		const unsubscribe = onAuthStateChanged(auth, currentUser => {
 			setUser(currentUser);
@@ -59,6 +63,7 @@ const AuthProvider = ({children}) => {
 		signInWithGoogle,
 		updateUser,
 		loading,
+		updateProfileData,
 	};
 
 	return <AuthContext value={authInfo}>{children}</AuthContext>;

@@ -11,7 +11,7 @@ const BookService = () => {
 
 	return (
 		<div>
-			<div className="flex items-center justify-center bg-blue-50">
+			<div className="min-h-screen flex items-center justify-center bg-blue-50">
 				<div className="bg-gray-800 p-8 rounded-xl shadow-lg w-90">
 					<h2 className="text-2xl font-semibold text-white text-center mb-6">
 						Book Now!
