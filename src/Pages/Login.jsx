@@ -1,15 +1,17 @@
-import {Lock, Mail} from "lucide-react";
+import {Eye, EyeOff, Lock, Mail, Target} from "lucide-react";
 import React, {useContext} from "react";
 import {Link, Navigate, useLocation, useNavigate} from "react-router";
 import {AuthContext} from "../Context/AuthContext/AuthContext";
 import toast from "react-hot-toast";
+import {GoEye} from "react-icons/go";
 
 const Login = () => {
 	const location = useLocation();
 	const navigate = useNavigate();
 	// console.log(location);
 
-	const {signInUser,  signInWithGoogle} = useContext(AuthContext);
+	const {signInUser, signInWithGoogle, showPassword, setShowPassword} =
+		useContext(AuthContext);
 
 	const handleSignInUser = e => {
 		e.preventDefault();
@@ -43,6 +45,11 @@ const Login = () => {
 			});
 	};
 
+	const handleToggle = e => {
+		e.preventDefault();
+		setShowPassword(!showPassword);
+	};
+
 	return (
 		<div>
 			<div className="min-h-screen flex items-center justify-center bg-blue-50">
@@ -68,19 +75,23 @@ const Login = () => {
 						</div>
 
 						{/* Password */}
-						<div className="">
+						<div>
 							<label className="text-gray-300 text-sm mb-1 block">
 								Password
 							</label>
+
 							<div className="flex items-center bg-gray-700 rounded-md px-3 py-2">
 								<Lock className="text-gray-400 w-5 h-5 mr-2" />
 								<input
-									type="password"
+									type={showPassword ? "text" : "password"}
 									required
 									name="password"
 									placeholder="Password"
 									className="bg-transparent outline-none text-white w-full placeholder-gray-400"
 								/>
+								<button onClick={handleToggle} className="text-white btn-xs">
+									{showPassword ? <EyeOff /> : <Eye />}
+								</button>
 							</div>
 						</div>
 						{/* Login Button */}

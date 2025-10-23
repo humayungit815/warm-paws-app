@@ -1,4 +1,4 @@
-import {Lock, Mail} from "lucide-react";
+import {Eye, EyeOff, Lock, Mail} from "lucide-react";
 import React, {useContext} from "react";
 import {Link, Navigate} from "react-router";
 import {AuthContext} from "../Context/AuthContext/AuthContext";
@@ -13,6 +13,8 @@ const Register = () => {
 		setUser,
 		updateUser,
 		signInWithGoogle,
+		showPassword,
+		setShowPassword,
 	} = useContext(AuthContext);
 
 	const passwordRegex = /^(?=.*[A-Z])(?=.*[a-z]).{6,}$/;
@@ -63,6 +65,11 @@ const Register = () => {
 				console.log(error.message);
 				toast.error(error.message);
 			});
+	};
+
+	const handleToggle = e => {
+		e.preventDefault();
+		setShowPassword(!showPassword);
 	};
 
 	return (
@@ -126,12 +133,15 @@ const Register = () => {
 							<div className="flex items-center bg-gray-700 rounded-md px-3 py-2">
 								<Lock className="text-gray-400 w-5 h-5 mr-2" />
 								<input
-									type="password"
+									type={showPassword ? "text" : "password"}
 									required
 									name="password"
 									placeholder="Password"
 									className="bg-transparent outline-none text-white w-full placeholder-gray-400"
 								/>
+								<button onClick={handleToggle} className="text-white btn-xs">
+									{showPassword ? <EyeOff /> : <Eye />}
+								</button>
 							</div>
 						</div>
 						{/* Login Button */}

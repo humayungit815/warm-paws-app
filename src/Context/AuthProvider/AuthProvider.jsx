@@ -15,6 +15,7 @@ const AuthProvider = ({children}) => {
 	const [error, setError] = useState("");
 	const [user, setUser] = useState(null);
 	const [loading, setLoading] = useState(true);
+	const [showPassword, setShowPassword] = useState(false);
 
 	const createUser = (email, password) => {
 		return createUserWithEmailAndPassword(auth, email, password);
@@ -64,6 +65,8 @@ const AuthProvider = ({children}) => {
 		updateUser,
 		loading,
 		updateProfileData,
+		showPassword,
+		setShowPassword,
 	};
 
 	return <AuthContext value={authInfo}>{children}</AuthContext>;
