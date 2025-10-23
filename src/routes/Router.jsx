@@ -9,6 +9,7 @@ import Register from "../Pages/Register";
 import UpdateProfile from "../Pages/UpdateProfile";
 import ShowDetails from "../Components/ShowDetails/ShowDetails";
 import PrivateRoute from "./PrivateRoute";
+import ForgotPassword from "../Pages/ForgotPassword";
 
 const router = createBrowserRouter([
 	{
@@ -26,7 +27,11 @@ const router = createBrowserRouter([
 			},
 			{
 				path: "/profile",
-				Component: Profile,
+				element: (
+					<PrivateRoute>
+						<Profile></Profile>
+					</PrivateRoute>
+				),
 			},
 			{
 				path: "/login",
@@ -48,6 +53,10 @@ const router = createBrowserRouter([
 					</PrivateRoute>
 				),
 				loader: () => fetch("/data.json"),
+			},
+			{
+				path: "/forgot-password",
+				Component: ForgotPassword,
 			},
 		],
 	},

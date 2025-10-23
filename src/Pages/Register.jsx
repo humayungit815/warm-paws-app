@@ -144,7 +144,7 @@ const Register = () => {
 								</button>
 							</div>
 						</div>
-						{/* Login Button */}
+						{/* Sign Up */}
 						{user ? (
 							<Navigate to="/"></Navigate>
 						) : (

@@ -1,9 +1,12 @@
 import React, {useContext} from "react";
 import {AuthContext} from "../Context/AuthContext/AuthContext";
 import toast from "react-hot-toast";
+import {useNavigate} from "react-router";
 
 const UpdateProfile = () => {
 	const {updateProfileData, user, setUser} = useContext(AuthContext);
+
+	const navigate = useNavigate();
 
 	const handleUpdate = e => {
 		e.preventDefault();
@@ -18,6 +21,7 @@ const UpdateProfile = () => {
 				setUser({...user, displayName: name, photoURL: photo});
 				toast.success("Profile updated successfully!");
 				e.target.reset();
+				navigate("/profile");
 			})
 			.catch(error => {
 				console.log(error.message);

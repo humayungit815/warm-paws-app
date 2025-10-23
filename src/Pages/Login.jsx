@@ -1,13 +1,14 @@
 import {Eye, EyeOff, Lock, Mail, Target} from "lucide-react";
-import React, {useContext} from "react";
+import React, {useContext, useState} from "react";
 import {Link, Navigate, useLocation, useNavigate} from "react-router";
 import {AuthContext} from "../Context/AuthContext/AuthContext";
 import toast from "react-hot-toast";
-import {GoEye} from "react-icons/go";
 
 const Login = () => {
 	const location = useLocation();
 	const navigate = useNavigate();
+
+	const [email, setEmail] = useState("");
 	// console.log(location);
 
 	const {signInUser, signInWithGoogle, showPassword, setShowPassword} =
@@ -66,6 +67,8 @@ const Login = () => {
 								<Mail className="text-gray-400 w-5 h-5 mr-2" />
 								<input
 									type="text"
+									value={email}
+									onChange={e => setEmail(e.target.value)}
 									required
 									name="email"
 									placeholder="Email"
@@ -93,6 +96,11 @@ const Login = () => {
 									{showPassword ? <EyeOff /> : <Eye />}
 								</button>
 							</div>
+							<Link to={`/forgot-password?email=${email}`}>
+								<p className="text-red-500 font-medium max-w-[150px] mt-4 text-sm cursor-pointer hover:text-gray-300 hover:underline">
+									Forgot Your Password?
+								</p>
+							</Link>
 						</div>
 						{/* Login Button */}
 						<button
