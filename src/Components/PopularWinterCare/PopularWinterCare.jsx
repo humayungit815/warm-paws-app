@@ -24,7 +24,7 @@ const PopularWinterCare = ({pets}) => {
 				</div>
 				<Link to={`/show-details/${serviceId}`}>
 					<button className="btn w-full bg-blue-800 text-white font-medium">
-						Show Details
+						View Details
 					</button>
 				</Link>
 			</div>

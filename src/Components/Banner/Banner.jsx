@@ -7,10 +7,10 @@ import "swiper/css/pagination";
 
 const Banner = () => {
 	const slides = [
-		"https://i.ibb.co.com/B2PLNH7s/chen-mizrach-07-YV0y-kqvw-unsplash-1.jpg",
-		"https://i.ibb.co.com/0jPcQpz0/loan-7-AIDE8-Prv-A0-unsplash.jpg",
-		"https://i.ibb.co.com/TxCkjTZx/manja-vitolic-g-KXKBY-C-Dk-unsplash.jpg",
-		"https://i.ibb.co.com/WpVzykVb/tran-mau-tri-tam-7-Qj-U-u2v-GDs-unsplash.jpg",
+		"https://i.ibb.co.com/twdMkYDd/carolina-sanchez-06yc-O3rs-Jb4-unsplash-1.jpg",
+		"https://i.ibb.co.com/KcLMMmcx/karsten-winegeart-CIe-E1-Pg5-YU-unsplash-1.jpg",
+		"https://i.ibb.co.com/FbxRgGFm/note-thanun-kh12-MYcy-IA-unsplash-1.jpg",
+		"https://i.ibb.co.com/4gmV0rZb/ryan-chen-FMd10pmdr-DM-unsplash-1.jpg",
 	];
 
 	return (
