@@ -4,7 +4,7 @@ Purpose of the Website:
 
 The purpose of this website is to provide a comprehensive winter care platform for pet owners, helping them keep their furry friends warm, safe, and healthy during the cold season. It serves as a one-stop solution where users can explore local pet care services, winter pet clothing, grooming options, and expert tips. The goal is to promote responsible pet care and ensure that every pet receives the comfort and protection they need throughout winter — all through a friendly, easy-to-use interface.
 
-Live URL:
+Live URL: https://warm-paws-app.web.app/
 
 Key Features:
 
