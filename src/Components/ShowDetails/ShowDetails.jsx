@@ -15,7 +15,7 @@ const ShowDetails = () => {
 	}, [data, id]);
 
 	return (
-		<div className="flex justify-center items-center gap-30">
+		<div className="flex flex-col md:flex-row justify-center items-center gap-30">
 			<DetailsCard services={services}></DetailsCard>
 			<BookService></BookService>
 		</div>

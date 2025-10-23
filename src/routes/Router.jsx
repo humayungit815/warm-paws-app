@@ -10,6 +10,7 @@ import UpdateProfile from "../Pages/UpdateProfile";
 import ShowDetails from "../Components/ShowDetails/ShowDetails";
 import PrivateRoute from "./PrivateRoute";
 import ForgotPassword from "../Pages/ForgotPassword";
+import Loading from "../Components/Loading/Loading";
 
 const router = createBrowserRouter([
 	{
@@ -20,10 +21,13 @@ const router = createBrowserRouter([
 				index: true,
 				Component: Home,
 				loader: () => fetch("/data.json"),
+				hydrateFallbackElement: <Loading></Loading>,
 			},
 			{
 				path: "/services",
 				Component: Services,
+				loader: () => fetch("/data.json"),
+				hydrateFallbackElement: <Loading></Loading>,
 			},
 			{
 				path: "/profile",
@@ -53,6 +57,7 @@ const router = createBrowserRouter([
 					</PrivateRoute>
 				),
 				loader: () => fetch("/data.json"),
+				hydrateFallbackElement: <Loading></Loading>,
 			},
 			{
 				path: "/forgot-password",

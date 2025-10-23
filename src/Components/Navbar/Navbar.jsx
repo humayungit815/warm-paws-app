@@ -4,9 +4,14 @@ import logoImg from "../../assets/logo.jpg";
 import {AuthContext} from "../../Context/AuthContext/AuthContext";
 import toast from "react-hot-toast";
 import userImg from "../../assets/user.png";
+import Loading from "../Loading/Loading";
 
 const Navbar = () => {
-	const {user, signOutUser} = useContext(AuthContext);
+	const {user, signOutUser, loading} = useContext(AuthContext);
+
+	if (loading) {
+		return <Loading></Loading>;
+	}
 
 	const handleSignOutUser = () => {
 		signOutUser();
@@ -41,7 +46,7 @@ const Navbar = () => {
 					{user ? (
 						<div className="relative group">
 							<img
-								className="w-[40px] h-[40px] rounded-full"
+								className="w-10 h-10 rounded-full"
 								src={user?.photoURL}
 								alt=""
 							/>

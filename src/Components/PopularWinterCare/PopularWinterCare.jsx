@@ -17,7 +17,9 @@ const PopularWinterCare = ({pets}) => {
 					<p className="text-gray-600 font-medium">{rating}</p>
 				</div>
 				<Link to={`/show-details/${serviceId}`}>
-					<button className="btn w-full bg-yellow-500">Show Details</button>
+					<button className="btn w-full bg-blue-800 text-white font-medium">
+						Show Details
+					</button>
 				</Link>
 			</div>
 		</div>
