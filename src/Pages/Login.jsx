@@ -39,6 +39,7 @@ const Login = () => {
 			.then(result => {
 				console.log(result.user);
 				toast.success("Login Successfully!");
+				navigate(`${location.state ? location.state : "/"}`);
 			})
 			.catch(error => {
 				console.log(error.message);

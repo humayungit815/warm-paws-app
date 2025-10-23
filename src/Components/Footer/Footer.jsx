@@ -1,3 +1,4 @@
+import {Facebook, Instagram, Youtube} from "lucide-react";
 import React from "react";
 
 const Footer = () => {
@@ -17,10 +18,27 @@ const Footer = () => {
 					<div>
 						<h3 className="text-xl font-bold mb-4">Follow Us</h3>
 						<div className="flex gap-4 mt-2">
-							<a href="#" className="hover:text-blue-400"></a>
-							<a href="#" className="hover:text-pink-500"></a>
-							<a href="#" className="hover:text-blue-500"></a>
-							<a href="#" className="hover:text-blue-700"></a>
+							<a
+								href="https://www.facebook.com/humayun.kobir.810316"
+								target="_blank"
+								className="hover:text-blue-400"
+							>
+								<Facebook />
+							</a>
+							<a
+								href="https://www.youtube.com/@ProgrammingHeroCommunity"
+								target="_blank"
+								className="hover:text-pink-500"
+							>
+								<Youtube />
+							</a>
+							<a
+								href="https://www.instagram.com/"
+								target="_blank"
+								className="hover:text-blue-500"
+							>
+								<Instagram />
+							</a>
 						</div>
 					</div>
 

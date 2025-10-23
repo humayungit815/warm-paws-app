@@ -6,7 +6,7 @@ const Profile = () => {
 	const {user} = useContext(AuthContext);
 	return (
 		<div className="py-10">
-			<div className="h-[400px] flex items-center w-[700px] mx-auto justify-center rounded-lg bg-gray-900 p-6">
+			<div className="h-[400px] flex items-center max-w-[700px] mx-auto justify-center rounded-lg bg-gray-900 p-6">
 				<div className="bg-gray-800 rounded-xl shadow-lg p-8 w-full max-w-md text-center">
 					<img
 						src={user?.photoURL || "user"}

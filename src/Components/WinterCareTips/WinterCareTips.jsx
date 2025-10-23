@@ -16,7 +16,7 @@ const WinterCareTips = () => {
 
 					<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
 						{/* Tip 1 */}
-						<div className="bg-white rounded-2xl shadow-md hover:shadow-xl transition-shadow duration-300 p-6 text-center">
+						<div className=" bg-white rounded-2xl shadow-md hover:shadow-xl transition-shadow duration-300 p-6 text-center">
 							<div className="flex justify-center mb-4">
 								<Thermometer className="text-blue-500 w-8 h-8" />
 							</div>
