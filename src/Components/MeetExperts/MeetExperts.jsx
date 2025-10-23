@@ -1,5 +1,8 @@
 import React from "react";
-
+import vet1 from "../../assets/vet1.jpg";
+import vet2 from "../../assets/vet2.jpg";
+import vet3 from "../../assets/vet3.jpg";
+import vet4 from "../../assets/vet4.jpg";
 const MeetExperts = () => {
 	return (
 		<div className="mt-10">
@@ -17,7 +20,7 @@ const MeetExperts = () => {
 						{/* Vet 1 */}
 						<div className="bg-white rounded-2xl shadow-md hover:shadow-xl transition-shadow duration-300 p-6">
 							<img
-								src="/assets/vet1.jpg"
+								src={vet1}
 								alt="Dr. Sarah Pawson"
 								className="w-40 h-40 mx-auto rounded-full object-cover mb-4"
 							/>
@@ -33,7 +36,7 @@ const MeetExperts = () => {
 						{/* Vet 2 */}
 						<div className="bg-white rounded-2xl shadow-md hover:shadow-xl transition-shadow duration-300 p-6">
 							<img
-								src="/assets/vet2.jpg"
+								src={vet3}
 								alt="Dr. John Tailor"
 								className="w-40 h-40 mx-auto rounded-full object-cover mb-4"
 							/>
@@ -49,7 +52,7 @@ const MeetExperts = () => {
 						{/* Vet 3 */}
 						<div className="bg-white rounded-2xl shadow-md hover:shadow-xl transition-shadow duration-300 p-6">
 							<img
-								src="/assets/vet3.jpg"
+								src={vet2}
 								alt="Dr. Bella Meow"
 								className="w-40 h-40 mx-auto rounded-full object-cover mb-4"
 							/>
@@ -63,7 +66,7 @@ const MeetExperts = () => {
 						{/* Vet 4 */}
 						<div className="bg-white rounded-2xl shadow-md hover:shadow-xl transition-shadow duration-300 p-6">
 							<img
-								src="/assets/vet4.jpg"
+								src={vet4}
 								alt="Dr. Max Barker"
 								className="w-40 h-40 mx-auto rounded-full object-cover mb-4"
 							/>

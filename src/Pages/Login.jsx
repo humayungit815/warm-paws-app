@@ -54,7 +54,7 @@ const Login = () => {
 	return (
 		<div>
 			<div className="min-h-screen flex items-center justify-center bg-blue-50">
-				<div className="bg-gray-800 p-8 rounded-xl shadow-lg w-90">
+				<div className="bg-gray-800 p-8 rounded-xl shadow-lg w-110">
 					<h2 className="text-2xl font-semibold text-white text-center mb-6">
 						Log in
 					</h2>
